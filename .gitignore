@@ -1,0 +1,43 @@
+# Environment & OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Editor & IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node & npm (if using any build tools in future)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# Build outputs (if using any build tools)
+dist/
+build/
+.cache/
+
+# OS files
+.trash/
+Recycled/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+
+# Logs
+*.log
+
+# Sensitive files
+.credentials
+secrets.json
+config.local.json
